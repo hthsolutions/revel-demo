@@ -1,0 +1,6 @@
+[server]
+enableAgentApi = true
+agentWaitTimeout = 30
+agentSessionTTL = 300
+agentMaxSessions = 5
+agentPreviewRows = 100
